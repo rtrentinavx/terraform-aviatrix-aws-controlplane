@@ -9,6 +9,6 @@ jobs:
 
     steps:
     - name: Check out code
-      uses: actions/checkout@master
+      uses: actions/checkout@61b9e3751b92087fd0b06925ba6dd6314e06f089 # master
     - name: Lint Terraform
-      uses: actionshub/terraform-lint@main
+      uses: actionshub/terraform-lint@9e854ecdc0ce5f5c0e4888a8d17bf9ad2a5c20cb # main
